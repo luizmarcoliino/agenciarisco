@@ -8,4 +8,5 @@
 @import url("hero.css") layer(components);
 @import url("trabalhos.css") layer(components);
 @import url("servicos.css") layer(components);
+@import url("contato.css") layer(components);
 @import url("utilities.css") layer(utilities);

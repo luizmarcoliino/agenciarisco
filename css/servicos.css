@@ -53,9 +53,8 @@
 .service-num,
 .service-name {
   font-size: clamp(1.75rem, 3.6vw, 3rem);
-  line-height: 1.05;
-  letter-spacing: -0.04em;
-  text-transform: uppercase;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
 }
 .service-num { font-weight: var(--weight-regular); }
 .service-name { font-weight: var(--weight-bold); }
