@@ -58,7 +58,7 @@
 
   --space-section: clamp(var(--space-8), 4rem + 5vw, var(--space-16));
 
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
   --text-xs:   0.75rem;   /* 12px */  --leading-xs:   1rem;     /* 16px */
